@@ -52,25 +52,25 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@provablehq/sdk@npm:^0.9.13":
-  version: 0.9.13
-  resolution: "@provablehq/sdk@npm:0.9.13"
+"@provablehq/sdk@file:../sdk/sdk::locator=aleo-sdk-deploy%40workspace%3A.":
+  version: 0.9.14
+  resolution: "@provablehq/sdk@file:../sdk/sdk#../sdk/sdk::hash=d8f036&locator=aleo-sdk-deploy%40workspace%3A."
   dependencies:
-    "@provablehq/wasm": "npm:^0.9.13"
+    "@provablehq/wasm": "npm:^0.9.14"
     "@scure/base": "npm:^2.0.0"
     comlink: "npm:^4.4.2"
     core-js: "npm:^3.40.0"
     mime: "npm:^4.0.6"
     sync-request: "npm:^6.1.0"
-    xmlhttprequest-ssl: "npm:^3.1.0"
-  checksum: 10c0/240ed42c5affea7df9412e1aeeea2d08a9223dc78bc52369052bd8adbd42a62845f4cd52879606d0cca06f569f7f3b894b09c1aff90f2f1c01c31c90d4f62b29
+    xmlhttprequest-ssl: "npm:^4.0.0"
+  checksum: 10c0/e0795eb28e959128ce0066b138f6c608d80ade250e77fb717af705264b97b7e352a0e9ac69873b589fa1fdd5a3d237f78d56dadf26178ee7057e7d4550933a98
   languageName: node
   linkType: hard
 
-"@provablehq/wasm@npm:^0.9.13":
-  version: 0.9.13
-  resolution: "@provablehq/wasm@npm:0.9.13"
-  checksum: 10c0/dfe9ff103c3e5bdb8a33501cf741fb7f4b6bed3ad02aa9753fdda8fd29e37c824d6c8772448781c8f715ec631e9662574f48b9d61454b1044bebbf0ccde8f450
+"@provablehq/wasm@npm:^0.9.14":
+  version: 0.9.14
+  resolution: "@provablehq/wasm@npm:0.9.14"
+  checksum: 10c0/bf8454b855c1a3c1ac35201524c0e34aef89120b4577df1128ff66034f4df8e5a4f1f340220fc83f0bf37e6e004d7fdc6b3d322b3be1b7b7f82c7e3886111e5b
   languageName: node
   linkType: hard
 
@@ -158,7 +158,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "aleo-sdk-deploy@workspace:."
   dependencies:
-    "@provablehq/sdk": "npm:^0.9.13"
+    "@provablehq/sdk": "file:../sdk/sdk"
     "@types/node": "npm:^24.10.0"
     "@vercel/ncc": "npm:^0.38.3"
     typescript: "npm:^5.9.3"
@@ -1165,10 +1165,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"xmlhttprequest-ssl@npm:^3.1.0":
-  version: 3.1.0
-  resolution: "xmlhttprequest-ssl@npm:3.1.0"
-  checksum: 10c0/66e8bd30adc90425bf71a3df82bf864ed854aebd0943ade0bf22717d119d47b7c913bae3df1f17c3aac6e72fe7588cd22c50cff9b48837a63b23c99024ebb9f1
+"xmlhttprequest-ssl@npm:^4.0.0":
+  version: 4.0.0
+  resolution: "xmlhttprequest-ssl@npm:4.0.0"
+  checksum: 10c0/e25af26d32480a21de00b20fae7589db54466b23a9bbab2cd9d6b498d0f90f0596615188cb3f425e70d44313af8d6f053a03cd44902842ac56265c440d34db34
   languageName: node
   linkType: hard
 

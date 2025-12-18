@@ -4,7 +4,7 @@ import {
 } from "@provablehq/sdk";
 import { AleoSigner } from "./signer.js";
 
-getOrInitConsensusVersionTestHeights("0,1,2,3,4,5,6,7,8,9,10");
+getOrInitConsensusVersionTestHeights("0,1,2,3,4,5,6,7,8,9,10,11");
 await initThreadPool();
 
 const main = async () => {
