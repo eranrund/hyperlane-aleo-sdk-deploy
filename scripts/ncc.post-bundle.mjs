@@ -24,14 +24,15 @@ async function prepend() {
         ? content.slice(shebang.length)
         : content;
       // Patch WASM loading to use file:// URL for Node.js compatibility
+      // module$N is a string path from ncc, convert it to file:// URL
       let patchedExecutable = executable.replace(
         /await __wbg_init\(\{ module_or_path: (module\$\d+) \}\)/g,
         'await __wbg_init({ module_or_path: pathToFileURL($1).href })'
       );
-      // Patch spawnWorker to convert filepath to file:// URL for Worker compatibility
+      // Patch spawnWorker to handle both URL objects and string paths for Worker compatibility
       patchedExecutable = patchedExecutable.replace(
         'const worker = new Worker(url,',
-        'const worker = new Worker(pathToFileURL(url),'
+        'const worker = new Worker(url instanceof URL ? url : pathToFileURL(url),'
       );
       const newContent = `${shebang}\n${dirnameDef}\n${patchedExecutable}`;
       await writeFile(outputFile, newContent, "utf8");
